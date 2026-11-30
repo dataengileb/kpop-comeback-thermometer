@@ -811,6 +811,9 @@ Resources:
       Name: !Sub ${AWS::StackName}-daily
       ScheduleExpression: !Ref ScheduleExpression
       ScheduleExpressionTimezone: America/Mexico_City
+      # v1 retired on 2026-11-30: v2 (dataengileb/kpop-comeback-thermometer-v2) runs the daily snapshot
+      # and holds this history. Set ENABLED to resume; every resource and all data are kept.
+      State: DISABLED
       FlexibleTimeWindow: {Mode: "OFF"}
       Target:
         Arn: !Ref Pipeline
