@@ -16,7 +16,7 @@ How strong is each new TWICE, NMIXX or tripleS launch at day 1, 7 and 28, compar
 
 Drawn with [Diagramon](https://github.com/dataengileb/diagramon) from [its source](docs/architecture.diagramon.txt). Cyan marks the main data flow, pink the alerts. The data layers and the order of the steps have their own diagrams in [diagrams.md](docs/diagrams.md).
 
-**v2:** the same system built evals-first, with every acceptance criterion as a deploy gate: [kpop-comeback-thermometer-v2](https://github.com/dataengileb/kpop-comeback-thermometer-v2) ([what changed](https://github.com/dataengileb/kpop-comeback-thermometer-v2/blob/main/docs/v1-vs-v2.md)).
+**Retired on 30 Nov 2026.** The daily schedule is disabled and the site shows the last successful run (29 Nov); every resource and all data are kept. **v2:** the same system built evals-first, with every acceptance criterion as a deploy gate: [kpop-comeback-thermometer-v2](https://github.com/dataengileb/kpop-comeback-thermometer-v2) ([what changed](https://github.com/dataengileb/kpop-comeback-thermometer-v2/blob/main/docs/v1-vs-v2.md)).
 
 A modernization of [my 2023 version](https://github.com/Proggleb/youtube_data_engineering_project) (EC2 + RDS + Tableau). Why it changed: [ADR 1](docs/adr/0001-serverless-batch-instead-of-ec2-rds.md).
 
