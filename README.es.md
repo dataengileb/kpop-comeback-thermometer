@@ -16,6 +16,8 @@
 
 Dibujado con [Diagramon](https://github.com/dataengileb/diagramon) a partir de [su fuente](docs/architecture.diagramon.txt). El cian marca el flujo principal de datos y el rosa, las alertas. Las capas de datos y el orden de los pasos tienen sus propios diagramas en [diagrams.md](docs/diagrams.md) (en inglés).
 
+**v2:** el mismo sistema construido con evals primero, con cada criterio de aceptación como compuerta de despliegue: [kpop-comeback-thermometer-v2](https://github.com/dataengileb/kpop-comeback-thermometer-v2) ([qué cambió](https://github.com/dataengileb/kpop-comeback-thermometer-v2/blob/main/docs/v1-vs-v2.md)).
+
 Es la modernización de [mi versión de 2023](https://github.com/Proggleb/youtube_data_engineering_project) (EC2 + RDS + Tableau). Por qué cambió: [ADR 1](docs/adr/0001-serverless-batch-instead-of-ec2-rds.md).
 
 ## Lo que sí es y lo que no
